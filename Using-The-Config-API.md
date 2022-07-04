@@ -57,5 +57,15 @@ By default the config file will look like this:
 ```
 
 ## Reading The Config
+Let's say you have your config already set up with default values, you can read the config by calling `.Get` and the type you are trying to get. For example if you wanted to get the `spawn_rates` group from the config you would call `Scribe.config.GetGroup("spawn_rates")`. Then to read a value from the `spawn_rates` group you could run `Scribe.config.GetGroup("spawn_rates").GetNumber("cruncher")`. This would return `2`.
+
+You can check if a group has a property by calling `.HasKey("property_name")`.
+
+To get the type of a property you can call `.Get("property_name").valueType`
 
 ## Updating The Config
+After properly setting up the config and reading your desired values your code might want to edit the config. In order to do that you can run `.Update("property_name", value)`. This will automatically save the update to the config file for future use. Arrays have a few more ways you can edit them like `Add` and `Insert`. You can check the length of an array by doing `array.length`.
+
+In order to remove values you just call `.Remove("property name")`
+
+In all the cases where you call a function that takes in a property name you may pass in an index if the group is an array.
