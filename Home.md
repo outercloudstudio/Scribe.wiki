@@ -1,1 +1,2 @@
-Welcome to the Scribe wiki!
+References:
+- [Registering Blocks](https://github.com/outercloudstudio/Scribe/wiki/)
