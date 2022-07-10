@@ -1,7 +1,7 @@
 ## References
 ### Data Driven Features
 - [Data Driven Particles](https://github.com/outercloudstudio/Scribe/wiki/Data-Driven-Features#particles)
-- [Data Driven Animations](https://github.com/outercloudstudio/Scribe/wiki/Data-Driven-Features#translate)
+- [Data Driven Animations](https://github.com/outercloudstudio/Scribe/wiki/Data-Driven-Features#animations)
 ### Config API
 - [Using The Config API](https://github.com/outercloudstudio/Scribe/wiki/Using-The-Config-API)
 ### Registering
