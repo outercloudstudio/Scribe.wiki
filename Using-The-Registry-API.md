@@ -9,4 +9,4 @@ Block entities may be registered with `RegisterBlockEntity`.
 Registering a particle is very similar to a block. Just call `RegisterParticle`. However one difference is you will need to run `RegisterClientParticle` in the `onInitializeClient` entrypoint. This also returns the particle however you may call `Scribe.GetParticle(identifier)` to get the particle.
 
 ## Entities
-Registering entities is similar to registering particles. There is a method for the client `RegisterClientEntity` and a method for the server `RegisterEntity`. There is is also `RegisterSpawnEgg` for easily creating a spawn egg. **Make sure to register the spawn egg __AFTER__ registering the entity.**
+Registering entities is similar to registering particles. There is a method for the client `RegisterClientEntity` and a method for the server `RegisterEntity`. There is is also `RegisterSpawnEgg` for easily creating a spawn egg. **Make sure to register the spawn egg AFTER registering the entity.**
