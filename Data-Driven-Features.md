@@ -1,6 +1,6 @@
 ## Particles
 ### Set Up The Files
-To use a data driven particle you first create the texture and `.json` file in the resources folder under particles that references the texture. Next you will need to create a file with a name of `particle_identifier.json` where `particle_identifier` is the particle identifier not including the namespace inside a folder called `data_driven_particle` inside your resources folder. We'll leave this blank for now.
+To use a data driven particle you first create the texture and `.json` file in the resources folder under particles that references the texture. Next you will need to create a file with a name of `particle_identifier.json` where `particle_identifier` is the particle identifier not including the namespace inside a folder called `data_driven_particles` inside your resources folder. We'll leave this blank for now.
 
 ### Initialize Data Driven Features
 In `onInitialize` of your mod class add the following code:
@@ -59,7 +59,7 @@ The current supported components are:
 Tick is especially useful because you can register a particle tick function using `registerDataDrivenClientParticleTick` to do custom movements and effects.
 
 ## Animations
-Setting up data driven animations is very similar to data driven particles. Create a `data_driven_animation` folder in your mod resources. Create a file name `animation_identifier.json` where `animation_identifier` is the identifier you wish the animation to have. In the animation json file replace the contents with the following json:
+Setting up data driven animations is very similar to data driven particles. Create a `data_driven_animations` folder in your mod resources. Create a file name `animation_identifier.json` where `animation_identifier` is the identifier you wish the animation to have. In the animation json file replace the contents with the following json:
 
 ```
 {
