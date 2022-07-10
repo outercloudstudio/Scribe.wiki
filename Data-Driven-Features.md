@@ -59,3 +59,52 @@ The current supported components are:
 Tick is especially useful because you can register a particle tick function using `RegisterDataDrivenClientParticleTick` to do custom movements and effects.
 
 ## Animations
+Setting up data driven animations is very similar to data driven particles. Create a `data_driven_animation` folder in your mod resources. Create a file name `animation_identifier.json` where `animation_identifier` is the identifier you wish the animation to have. In the animation json file replace the contents with the following json:
+
+```
+{
+  "length": 5,
+  "bones": {
+    "body": {
+      "translate": {
+        "0.0": {
+          "interpolation": "linear",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "2.5": {
+          "interpolation": "linear",
+          "x": 0,
+          "y": 16,
+          "z": 0
+        },
+        "5": {
+          "interpolation": "linear",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  }
+}
+```
+
+### Initialize Data Driven Features
+In `onInitialize` of your mod class add the following code:
+
+```
+@Override
+public void onInitialize() {
+    Scribe.InitializeDataDrivenFeatures();
+		
+    [...] //The rest of initialize
+}
+```
+
+### Use Data Driven Animations On A Model
+In your in the `setAngles` method of your entity model add at the end `updateAnimation(entity.yourAnimationState, DataDrivenAnimation.Get(identifier of the animation), animationProgress);`
+
+### Supported Features
+Data driven animations supports `translate`, `rotate`, and `scale`. It also supports the `linear` and `catmullrom` interpolation modes.
