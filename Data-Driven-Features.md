@@ -57,3 +57,5 @@ The current supported components are:
 * tick
 
 Tick is especially useful because you can register a particle tick function using `RegisterDataDrivenClientParticleTick` to do custom movements and effects.
+
+## Animations
